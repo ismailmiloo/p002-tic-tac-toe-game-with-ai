@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "scope": "Standalone clean-room Python stdlib algorithms and existing CLI only",
+  "tests_run": 6,
+  "actual_test_ids": [
+    "test_foundations.TicTacToeTests.test_empty_board_is_x_turn",
+    "test_foundations.TicTacToeTests.test_exhaustive_no_loss_both_sides",
+    "test_foundations.TicTacToeTests.test_illegal_and_terminal_states",
+    "test_foundations.TicTacToeTests.test_minimax_wins_and_blocks",
+    "test_portable.PortableGameTests.test_every_board_reachable_or_rejected",
+    "test_portable.PortableGameTests.test_move_rejects_bool_and_wrong_index_types"
+  ],
+  "cli_checks": 3,
+  "tested_source_sha256": {
+    "README.md": "a8e9be530aed893d441ee97af8374dfd07ed368403eff18a8a79353091e1c959",
+    "SOURCE-PROVENANCE.json": "ea1fdc4c990caead77d60c777e5a02e0e17ebf56a01528b8195cce8ef3453962",
+    ".gitignore": "10a210daf14eb4dcb3ca47f4d546a0728093d16241fd25abe94b31bb731a9733",
+    "requirements.txt": "3b4664866d2897d6ce0d178b86c18441d2534dd61099ae5f0a410b628535d5e3",
+    "pyproject.toml": "3538627594fcbb9d9ef3a816169d3c49f517806ab579d45ac1f9154dfe121a8e",
+    "test_foundations.py": "6a951af6b1627b1a21d7cf638b3a78c6c410524827462c7ec584200c4cb5af55",
+    "test_portable.py": "0f5b26aa5e8950b83b13af9fd48d0af71e43d3ec0169310d452cc5c6244bff7a",
+    "tictactoe.py": "feb0254863669daffa3e9a6721e2cfc2b53878629e2c7ca623384cf96b616cbb"
+  },
+  "test_runtime": "Python 3.14.9 on Windows; Python >=3.10 portability declared but other versions/OS not exercised",
+  "native_supervisor": {
+    "profile": "light",
+    "assigned_before_resume": true,
+    "remaining_processes": 0,
+    "limits": {
+      "memory_bytes": 805306368,
+      "peak_memory_bytes": 37261312,
+      "limit_flags": 8712,
+      "active_process_limit": 8,
+      "cpu_flags": 5,
+      "cpu_rate": 2000
+    }
+  },
+  "raw_evidence": "Retained locally in release workspace packaging-p002-p017/output01.txt, actual-results.json, native01.json",
+  "publication": "NOT_PUBLISHED",
+  "license": "UNDECIDED",
+  "browser": "NOT_INCLUDED_NOT_RUN",
+  "scientific_validation": "NOT_CLAIMED"
+}

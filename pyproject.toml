@@ -1,0 +1,7 @@
+[project]
+name = "p002-tic-tac-toe-game-with-ai"
+version = "0.1.0"
+description = "Standalone original educational algorithm demonstration"
+requires-python = ">=3.10"
+dependencies = []
+# License intentionally undecided. Run directly; no installation required.

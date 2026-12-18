@@ -1,0 +1,37 @@
+{
+  "project_id": "P002",
+  "scope": "Standalone Python algorithm/CLI only; shared browser UI deliberately excluded",
+  "source_allowlist": [
+    "tictactoe.py",
+    "test_foundations.py"
+  ],
+  "source_root_fact": "Agent-Learning-Lab/foundations",
+  "source_hashes": {
+    "tictactoe.py": "feb0254863669daffa3e9a6721e2cfc2b53878629e2c7ca623384cf96b616cbb",
+    "test_foundations.py": "621e3fa490366d333cca0c437a86ff40e9eb75b32eb98f0ab199edb38387b329",
+    "README.md": "150a3e6092f2bc90df725fc5c09c4b977a4ea37e501f59d3907d48e3aef18e13"
+  },
+  "canonical_acceptance_record": "2",
+  "source_test_class": "TicTacToeTests",
+  "source_test_class_lines": [
+    15,
+    58
+  ],
+  "test_transformation": "Exact original load helper and selected TestCase body; other project class excluded; unittest main retained. No assertions changed.",
+  "staged_hashes": {
+    "tictactoe.py": "feb0254863669daffa3e9a6721e2cfc2b53878629e2c7ca623384cf96b616cbb",
+    "test_foundations.py": "6a951af6b1627b1a21d7cf638b3a78c6c410524827462c7ec584200c4cb5af55"
+  },
+  "attribution": "Foundation README calls these original educational builds; intake search URLs are not source repositories. No further authorship or rights proof available.",
+  "license": "MIT (house instrument, owner-delegated grant); synthetic fixtures CC0-1.0",
+  "excluded": [
+    "shared index.html",
+    "game.js",
+    "dataset.js",
+    "other project implementation",
+    "existing outputs",
+    "private data",
+    "models",
+    "media"
+  ]
+}
